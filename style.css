@@ -27,7 +27,7 @@ form{
     display: flex;
     justify-content: center;
     flex-direction: column;
-    margin-bottom: 88rem;
+    margin-bottom: 100rem;
     margin-top: 5rem;
     padding: 2rem;
     font-size: large;
@@ -50,7 +50,9 @@ select{
     border-radius: 0.5rem;
 }
 
-#sub{
+button{
+    display: block;
+    margin: auto;
     margin-top: 3rem;
     width: 15dvh;
     height: 3rem;
