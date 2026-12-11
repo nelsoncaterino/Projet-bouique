@@ -16,33 +16,10 @@ body {
     background-color: var(--body-background);
     color           : var(--body-text);
 }
-
-nav {
-h3{
+h1{
     display: flex;
-    justify-self: flex-start;
-
-}
-    background-color: var(--background-navbar);
-    display: flex;
-    justify-content: flex-end;
-    position: static;
-    margin-top: 0;
-    width: 100%;
-    align-items: center;
-    ul{
-        display: flex;
-        flex-direction: row;
-        padding: 1.6rem;
-        text-align: end;
-        margin: 0;
-        list-style: none;
-        text-decoration: none;
-
-    }
-    li{
-        padding: 1.6rem;
-    }
+    justify-content: center;
+    margin-top: 2rem;
 }
 form{
     background-color: var(--background-form-film);
@@ -54,7 +31,7 @@ form{
     margin-top: 5rem;
     padding: 2rem;
     font-size: large;
-    /* justify-self: center; */
+    justify-self: center;
     
     
 }
@@ -63,20 +40,17 @@ input{
     font-size: large;
     padding: 0.5rem;
     border-radius: 0.5rem;
-    width: 70rem;
-    display: flex;
-    /* justify-self: center; */
+    width: 30rem;
 }
 select{
-    width: 71.3rem;
+    display: flex;
+    width: 31.5rem;
     height: 2.5rem;
     font-size: large;
     border-radius: 0.5rem;
 }
-label{
-    margin-top: 1rem;
-}
-/* button{
+
+#sub{
     margin-top: 3rem;
     width: 15dvh;
     height: 3rem;
@@ -86,4 +60,5 @@ label{
     border-radius: 0.5rem;
     &:hover{
         border-color: var(--border-color-connexion)
-    } */
+    }
+}
